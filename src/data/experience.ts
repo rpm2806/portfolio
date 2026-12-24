@@ -5,13 +5,12 @@ export const experiences = [
     location: "Nagothane, Maharashtra, India",
     period: "Sep 2026 – Present",
     current: true,
-    description: "Working on data pipelines, cloud integration, and AI‑enhanced decision support for internal analytics.",
+    description: "Condition assessment and performance monitoring of rotating equipment.",
     highlights: [
-      "Built an automated data ingestion workflow using Python and PostgreSQL.",
-      "Integrated LLM-powered insights into internal dashboards.",
-      "Collaborated with cross‑functional teams to define data schemas.",
+      "Review equipment parameters, including vibration and temperature readings.",
+      "Examine operating trends to support abnormality identification and equipment reliability.",
     ],
-    skills: ["Python", "PostgreSQL", "FastAPI", "LLM APIs", "Git", "Agile"]
+    skills: ["Condition Monitoring", "Trend Analysis", "Equipment Reliability"]
   },
   {
     role: "Data Analyst Intern",
@@ -19,11 +18,11 @@ export const experiences = [
     location: "Gaya, Bihar, India",
     period: "May 2025 – Jul 2025",
     current: false,
-    description: "Analyzed sales and operational data to provide actionable insights for senior management.",
+    description: "Analyzed sales and operational data to support business reporting.",
     highlights: [
-      "Designed SQL queries for KPI extraction on a 2‑million‑row dataset.",
-      "Created Power BI dashboards with drill‑down capabilities.",
-      "Automated weekly reporting scripts, reducing manual effort by 80%.",
+      "Developed 5 Power BI dashboards for 15+ stakeholders.",
+      "Streamlined recurring reporting using SQL and Python, saving 8+ hours of manual effort per week.",
+      "Analyzed 100K+ transactional records to investigate revenue leakage and customer retention gaps.",
     ],
     skills: ["SQL", "Power BI", "Python", "Excel", "Data Cleaning"]
   },

@@ -20,17 +20,33 @@ export const projects: Project[] = [
     title: "Vriksh Students Federation Portal",
     tagline: "Full‑stack portal for student federation management",
     description:
-      "A Next.js 15 application with TypeScript, Prisma ORM, PostgreSQL, and Cloudinary integration. Enables event creation, volunteer management, and media uploads.",
+      "A Next.js application with TypeScript, Prisma ORM, PostgreSQL, and Cloudinary. Manages student records, contributions, receipts, and expenses with an approval workflow.",
     categories: ["Software Engineering"],
     status: "live",
     liveUrl: "https://vriksh-sf.vercel.app",
     githubUrl: "https://github.com/rpm2806/VSF",
     tech: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Cloudinary", "Tailwind CSS"],
     highlights: [
-      "Server‑side rendering with incremental static regeneration",
+      "Protected document access through an authenticated image proxy",
       "Role‑based access control",
       "Responsive UI with dark mode",
       "CI/CD via Vercel",
+    ],
+  },
+  {
+    id: "routewise",
+    title: "RouteWise",
+    tagline: "Interactive pathfinding visualizer with a C++17 engine",
+    description:
+      "Graph algorithm workbench where BFS, Dijkstra, and Bellman-Ford run in C++17 compiled to WebAssembly, with a React and TypeScript interface for building graphs and stepping through each run.",
+    categories: ["Software Engineering"],
+    status: "repo-only",
+    githubUrl: "https://github.com/rpm2806/routewise-dsa-visualizer",
+    tech: ["C++17", "WebAssembly", "React", "TypeScript", "Vite", "Tailwind CSS"],
+    highlights: [
+      "Step-by-step execution trace emitted by the C++ engine",
+      "Interactive graph editor with presets and JSON import/export",
+      "Side-by-side algorithm comparison on the same graph",
     ],
   },
   {
@@ -38,16 +54,16 @@ export const projects: Project[] = [
     title: "GitaGuideAI",
     tagline: "AI‑powered personal teacher inspired by Bhagavad Gita",
     description:
-      "Next.js front‑end with FastAPI backend, Groq LLM API, LangChain, and Retrieval‑Augmented Generation (RAG). Provides interactive Q&A on Gita verses.",
+      "Next.js front‑end with a FastAPI backend, Groq LLM API, and a custom Retrieval‑Augmented Generation (RAG) pipeline. Provides interactive Q&A on Gita verses.",
     categories: ["AI & Machine Learning"],
     status: "live",
     liveUrl: "https://gita-guide-ai.vercel.app",
     githubUrl: "https://github.com/rpm2806/GitaGuideAI",
-    tech: ["Next.js", "FastAPI", "Python", "LangChain", "Groq", "Tailwind CSS"],
+    tech: ["Next.js", "FastAPI", "Python", "NumPy", "Groq", "Tailwind CSS"],
     highlights: [
       "Semantic search over curated Gita knowledge base",
-      "Streaming responses with token‑by‑token display",
-      "Dockerized backend for reproducible deployment",
+      "TF‑IDF fallback when the embedding API is unavailable",
+      "Rate limiting, input safety checks, and automatic LLM model failover",
     ],
   },
   {
@@ -55,15 +71,15 @@ export const projects: Project[] = [
     title: "Sentiment140 ML System",
     tagline: "Linear SVM + TF‑IDF sentiment classifier",
     description:
-      "A Streamlit web app that classifies tweets as positive or negative with ~89% accuracy using Scikit‑learn.",
+      "A Streamlit web app that classifies tweets as positive or negative using Scikit‑learn.",
     categories: ["Data Analytics", "AI & Machine Learning"],
     status: "repo-only",
     githubUrl: "https://github.com/rpm2806/Sentiment140-ML-System",
     tech: ["Python", "Scikit‑learn", "Streamlit", "SVM", "TF‑IDF"],
     highlights: [
       "End‑to‑end pipeline: data loading → preprocessing → model training → UI",
-      "Supports custom tweet input and model retraining",
-      "Dockerfile for containerized deployment",
+      "Custom text input with a separate retraining script",
+      "Keyword rules layered on top of the SVM score",
     ],
   },
   {
@@ -71,29 +87,14 @@ export const projects: Project[] = [
     title: "Crop Recommendation ML",
     tagline: "Random Forest classifier for agricultural recommendations",
     description:
-      "Streamlit app that suggests optimal crops based on soil parameters and environmental data using a Random Forest model.",
+      "Jupyter notebooks that compare seven classifiers for recommending a crop from soil and climate data, with Random Forest selected as the final model.",
     categories: ["Data Analytics"],
     status: "repo-only",
     githubUrl: "https://github.com/rpm2806/crop-recommendation-ml",
-    tech: ["Python", "Scikit‑learn", "Streamlit", "Random Forest"],
+    tech: ["Python", "Scikit‑learn", "Pandas", "Random Forest"],
     highlights: [
-      "Interactive sliders for soil input",
-      "Model explainability with feature importance plots",
-    ],
-  },
-  {
-    id: "walmart-sales",
-    title: "Walmart Sales Data Analysis",
-    tagline: "SQL analysis of 10 K sales records",
-    description:
-      "SQL scripts and Jupyter notebooks performing exploratory data analysis on Walmart sales data, uncovering trends and insights.",
-    categories: ["Data Analytics"],
-    status: "repo-only",
-    githubUrl: "https://github.com/rpm2806/Walmart-Sales-Data-Analysis--SQL-Project",
-    tech: ["SQL", "PostgreSQL", "Python", "Jupyter"],
-    highlights: [
-      "Aggregated sales by region and product category",
-      "Identified seasonal patterns and growth opportunities",
+      "Seven models compared with 5‑fold cross‑validation",
+      "22 crop classes from 7 soil and climate features",
     ],
   },
 ];

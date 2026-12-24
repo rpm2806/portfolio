@@ -66,7 +66,7 @@ export default function Projects() {
               Featured Projects
             </h2>
             <p style={{ color: "var(--text-secondary)", lineHeight: 1.7, maxWidth: "480px" }}>
-              A selection of software, data, and AI projects — each with a real repository and documented implementation.
+              A selection of software, data, and AI projects, with source code or a live demo for each.
             </p>
           </div>
 
@@ -229,17 +229,19 @@ export default function Projects() {
 
                 {/* Links */}
                 <div style={{ display: "flex", gap: "10px", marginTop: "auto" }}>
-                  <a
-                    href={project.githubUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn-secondary"
-                    style={{ fontSize: "13px", padding: "8px 16px", flex: 1, justifyContent: "center" }}
-                    aria-label={`View ${project.title} source code on GitHub`}
-                  >
-                    <GithubIcon size={14} />
-                    Code
-                  </a>
+                  {project.githubUrl && (
+                    <a
+                      href={project.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-secondary"
+                      style={{ fontSize: "13px", padding: "8px 16px", flex: 1, justifyContent: "center" }}
+                      aria-label={`View ${project.title} source code on GitHub`}
+                    >
+                      <GithubIcon size={14} />
+                      Code
+                    </a>
+                  )}
                   {project.liveUrl && (
                     <a
                       href={project.liveUrl}

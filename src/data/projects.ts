@@ -9,7 +9,7 @@ export interface Project {
   categories: ProjectCategory[];
   status: ProjectStatus;
   liveUrl?: string;
-  githubUrl: string;
+  githubUrl?: string;
   tech: string[];
   highlights: string[];
 }
@@ -24,7 +24,6 @@ export const projects: Project[] = [
     categories: ["Software Engineering"],
     status: "live",
     liveUrl: "https://vriksh-sf.vercel.app",
-    githubUrl: "https://github.com/rpm2806/VSF",
     tech: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Cloudinary", "Tailwind CSS"],
     highlights: [
       "Protected document access through an authenticated image proxy",

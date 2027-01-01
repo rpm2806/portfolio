@@ -95,10 +95,6 @@ export default function HomePage() {
                 <dt>Interests</dt>
                 <dd>AI, machine learning, data analytics and industrial automation</dd>
               </div>
-              <div>
-                <dt>Problem solving</dt>
-                <dd>400+ DSA problems solved</dd>
-              </div>
             </dl>
           </div>
           <dl className="stats">

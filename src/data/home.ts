@@ -16,7 +16,7 @@ export const roles = [
   {
     role: "Graphic Design Head",
     org: "PRAKRITI, NIT Durgapur",
-    when: "May 2025 to May 2026",
+    when: "2023 to 2026",
     text: "Set the visual identity of the festival across posters, social media and merchandise.",
   },
   {
